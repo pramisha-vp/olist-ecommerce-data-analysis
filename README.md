@@ -49,8 +49,7 @@ The project uses Python for data cleaning and preparation and MySQL for querying
 Olist Brazilian E-Commerce Public Dataset – Kaggle.
 
 ## Project Scope
-This is an end-to-end data analysis project using Python and MySQL. It focuses on data preparation, SQL analysis, and business insights. No Power BI dashboard is included.
-
+This is an end-to-end data analysis project using Python and MySQL. It focuses on data preparation, SQL analysis, and business insights.
 ## Author
 Pramisha VP
 
