@@ -1,6 +1,6 @@
 # Brazilian E-Commerce Data Analysis (Olist)
 
-# Brazilian E-Commerce Data Analysis (Olist)
+
 
 ## Project Overview
 This project focuses on analyzing Brazilian e-commerce operations using the Olist public dataset. The objective is to explore order performance, customer behavior, payment patterns, product categories, seller performance, and delivery trends through data analysis.
