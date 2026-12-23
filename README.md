@@ -1,61 +1,60 @@
 # Brazilian E-Commerce Data Analysis (Olist)
-Olist Brazilian E-Commerce Data Analysis
 
-An end-to-end analytics project using Python (Pandas) and MySQL to study sales, products, customers, payments, delivery, reviews and sellers on the Olist marketplace (September 2016 to September 2018).
+# Brazilian E-Commerce Data Analysis (Olist)
 
-Highlights
-Area	Finding
-Sales	R$15,843,553.24 total order value (items + freight) across 98,666 orders; average order value R$160.58
-Seasonality	November 2017 was the highest-revenue month (R$1,179,143.77)
-Products	health_beauty led item revenue; bed_bath_table led items sold
-Customers	Only 3.13% of customers were repeat customers
-Payments	Credit cards accounted for the largest share of payment value
-Delivery	6.62% of orders were late on a calendar-date basis
-Satisfaction	Average review score was 4.30 for early deliveries and 2.38 for late ones (reviewed orders only; an association, not proof of cause)
-Sellers	The highest-revenue seller did not have the best delivery or review metrics
-Documentation
-Data preparation and database: cleaning decisions, derived features, MySQL import and validation
-Analysis results: all 30 business questions, grouped into seven areas
-Workflow
-Raw Olist CSVs
-Clean and prepare Python / Pandas
-Staging tables MySQL
-Typed final tables
-Validation
-30 SQL business questions
-Objectives
-Measure overall marketplace sales performance
-Identify high-performing categories, products and sellers
-Compare one-time and repeat customer behaviour
-Understand geographical, payment and instalment patterns
-Evaluate delivery performance and customer satisfaction
-Tools
-Tool	Purpose
-Python, Pandas	Data inspection, cleaning and preparation
-Google Colab	Python development environment
-MySQL 8.0, Workbench 8.0.46	Relational database and SQL analysis
-Power BI	Dashboard development (not covered in this documentation)
-GitHub	Documentation and portfolio hosting
-Recommendations
-Sales: monitor monthly and seasonal trends, investigate what drove peak months, and track item revenue and freight separately.
-Products: keep monitoring health_beauty and watches_gifts, investigate low-scoring categories, and assess high-value low-volume categories separately.
-Customers: monitor the repeat rate and explore ways to improve retention.
-Payments: monitor credit-card usage, analyse vouchers separately, and study how instalments relate to payment amounts.
-Delivery: investigate high late-delivery months (particularly March 2018), focus on slower regions, and flag at-risk orders early.
-Satisfaction: follow up on late and undelivered orders and communicate delays proactively.
-Sellers: evaluate revenue, delivery reliability and review score together.
-Limitations and open items
-The data starts and ends with partial months.
-Product and operating costs are unavailable, so profit cannot be calculated.
-Products are identified by ID because descriptive names are not reliably available.
-Some customer and seller postal codes have no geolocation match.
-84,383 of the 98,666 orders in order_features have no review score, so review findings cover only a subset of orders.
-Reviews are order-level. Category and seller scores are not direct product or seller ratings.
-Open: purchase-frequency totals (Q12) differ from actual order rows by 90.
-Open: the like-for-like year-on-year comparison (Q3) has not yet been recorded.
-Dataset
+## Project Overview
+This project focuses on analyzing Brazilian e-commerce operations using the Olist public dataset. The objective is to explore order performance, customer behavior, payment patterns, product categories, seller performance, and delivery trends through data analysis.
 
-Brazilian E-Commerce Public Dataset by Olist
+The project uses Python for data cleaning and preparation and MySQL for querying, analysis, and extracting business insights.
 
+## Tools & Technologies
+- Python
+- Pandas
+- Google Colab
+- MySQL
+- MySQL Workbench
+- SQL
 
+## Project Workflow
+1. **Data Collection:** Obtained the Olist Brazilian E-Commerce public dataset.
+2. **Data Cleaning:** Inspected and cleaned datasets using Python and Pandas.
+3. **Data Preparation:** Prepared cleaned datasets for MySQL import.
+4. **Database Analysis:** Imported the data into MySQL and performed data validation and analysis.
+5. **Business Analysis:** Developed and executed 30 SQL business queries to investigate different aspects of e-commerce operations.
+6. **Documentation:** Recorded the analysis process, results, key findings, and limitations.
+
+## Key Areas of Analysis
+- Order and sales performance
+- Customer purchasing behavior
+- Payment methods and payment patterns
+- Product category performance
+- Seller performance
+- Delivery performance and delays
+- Customer review analysis
+- Geographical distribution of customers and sellers
+
+## Key Findings
+- Total order-feature records analyzed: 98,666.
+- Total order value analyzed: approximately R$15.84 million.
+- Health & Beauty was the leading product category by revenue.
+- São Paulo was a major market for both customers and sellers.
+- Credit cards were the most frequently used payment method.
+- Delivery performance and customer reviews were examined to identify operational patterns.
+
+## Repository Structure
+- `Python/` – Python data cleaning and preparation.
+- `SQL/` – SQL queries and business analysis.
+- `Documentation/` – Detailed project documentation.
+- `Data/` – Dataset information and source details.
+
+## Dataset Source
+Olist Brazilian E-Commerce Public Dataset – Kaggle.
+
+## Project Scope
+This is an end-to-end data analysis project using Python and MySQL. It focuses on data preparation, SQL analysis, and business insights. No Power BI dashboard is included.
+
+## Author
+Pramisha VP
+
+Aspiring Data Analyst | Integrated M.Sc. Statistics Graduate
 
